@@ -1,1 +1,1 @@
-#****Jupyter Notebook python and machine learning small projects
+# Jupyter Notebook python and machine learning small projects
